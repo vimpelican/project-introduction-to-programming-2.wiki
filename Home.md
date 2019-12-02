@@ -1,5 +1,4 @@
 * 자율 프로젝트를 진행하는 데 필요한 문서들이 정리되어 있습니다.
-* 필요한 내용이 있을 경우 추가로 작성해 주시면 감사하겠습니다.
 ***
 ## 목차
 1. [구현해야 하는 기능들](https://github.com/chogyejin2/2019-2-Introduction-to-Programming_2-Project/wiki/%EA%B5%AC%ED%98%84%ED%95%B4%EC%95%BC-%ED%95%98%EB%8A%94-%EA%B8%B0%EB%8A%A5)
