@@ -5,3 +5,4 @@
 1. [구현해야 하는 기능들](https://github.com/chogyejin2/2019-2-Introduction-to-Programming_2-Project/wiki/%EA%B5%AC%ED%98%84%ED%95%B4%EC%95%BC-%ED%95%98%EB%8A%94-%EA%B8%B0%EB%8A%A5)
 2. [기능에 띠라 분류한 클래스 구조](https://github.com/chogyejin2/2019-2-Introduction-to-Programming_2-Project/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4-%EA%B5%AC%EC%A1%B0)
 3. [입력 형식](https://github.com/snustcice/introduction-to-programming-2-project/wiki/%EC%9E%85%EB%A0%A5-%ED%98%95%EC%8B%9D)
+4. 
