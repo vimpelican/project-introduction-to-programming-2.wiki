@@ -8,3 +8,4 @@
 
 ## 참고자료
 * [isalpha()](http://www.cplusplus.com/reference/cctype/isalpha/)
+* [#ifndef을 이용한 헤더 중복 방지](https://dhhwang89.tistory.com/59)
