@@ -9,3 +9,4 @@
 ## 참고자료
 * [isalpha()](http://www.cplusplus.com/reference/cctype/isalpha/)
 * [#ifndef을 이용한 헤더 중복 방지](https://dhhwang89.tistory.com/59)
+* [error: 비정적 멤버 참조는 특정 개체에 상대적이어야 합니다](http://blog.naver.com/PostView.nhn?blogId=wlvkddlwkd&logNo=221357697892&categoryNo=0&parentCategoryNo=0&viewDate=&currentPage=1&postListTopCurrentPage=1&from=postView&userTopListOpen=true&userTopListCount=5&userTopListManageOpen=false&userTopListCurrentPage=1)
