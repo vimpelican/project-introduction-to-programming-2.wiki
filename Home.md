@@ -13,4 +13,4 @@
 * [C++ 로 짠 스택 계산기](https://3dmpengines.tistory.com/477)
 * [C++ 문자열 계산기](https://penglog.tistory.com/99)
 * [C++ 공학용 계산기](https://dw1028.tistory.com/26)
-* [#include <sstream>](https://word.tistory.com/24)
+* [#include sstream](https://word.tistory.com/24)
