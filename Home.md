@@ -10,7 +10,5 @@
 * [isalpha()](http://www.cplusplus.com/reference/cctype/isalpha/)
 * [#ifndef을 이용한 헤더 중복 방지](https://dhhwang89.tistory.com/59)
 * [error: 비정적 멤버 참조는 특정 개체에 상대적이어야 합니다](http://blog.naver.com/PostView.nhn?blogId=wlvkddlwkd&logNo=221357697892&categoryNo=0&parentCategoryNo=0&viewDate=&currentPage=1&postListTopCurrentPage=1&from=postView&userTopListOpen=true&userTopListCount=5&userTopListManageOpen=false&userTopListCurrentPage=1)
-* [C++ 로 짠 스택 계산기](https://3dmpengines.tistory.com/477)
-* [C++ 문자열 계산기](https://penglog.tistory.com/99)
-* [C++ 공학용 계산기](https://dw1028.tistory.com/26)
+* [[C++] 사칙 연산 계산기 (제대로 된 infix -> postfix, 중위표기법 -> 후위표기법)](https://maytrees.tistory.com/71)
 * [#include sstream](https://word.tistory.com/24)
