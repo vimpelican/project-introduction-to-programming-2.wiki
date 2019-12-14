@@ -15,3 +15,4 @@
 * [ios::sync_with_stdio(false); 에 관한 질문입니다!](https://www.acmicpc.net/board/view/8074)
 * [C++ calculator using classes](https://codereview.stackexchange.com/questions/146616/c-calculator-using-classes)
 * [Why is “using namespace std;” considered bad practice?](https://stackoverflow.com/questions/1452721/why-is-using-namespace-std-considered-bad-practice)
+* [C++ string::npos를 이용한 단어 찾기](https://blankspace-dev.tistory.com/314)
