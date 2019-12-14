@@ -14,3 +14,7 @@
 * [C++ calculator using classes](https://codereview.stackexchange.com/questions/146616/c-calculator-using-classes)
 * [Why is “using namespace std;” considered bad practice?](https://stackoverflow.com/questions/1452721/why-is-using-namespace-std-considered-bad-practice)
 * [C++ string::npos를 이용한 단어 찾기](https://blankspace-dev.tistory.com/314)
+* [행렬 기초 연산](https://ratsgo.github.io/linear%20algebra/2017/03/14/operations/)
+* [역행렬 공식](https://mathbang.net/567)
+* [C++ 행렬 라이브러리(Eigen)](http://eigen.tuxfamily.org/index.php?title=Main_Page)
+* [What are the most widely used C++ vector/matrix math/linear algebra libraries, and their cost and benefit tradeoffs?](https://stackoverflow.com/questions/1380371/what-are-the-most-widely-used-c-vector-matrix-math-linear-algebra-libraries-a)
