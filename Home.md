@@ -12,3 +12,5 @@
 * [error: 비정적 멤버 참조는 특정 개체에 상대적이어야 합니다](http://blog.naver.com/PostView.nhn?blogId=wlvkddlwkd&logNo=221357697892&categoryNo=0&parentCategoryNo=0&viewDate=&currentPage=1&postListTopCurrentPage=1&from=postView&userTopListOpen=true&userTopListCount=5&userTopListManageOpen=false&userTopListCurrentPage=1)
 * [[C++] 사칙 연산 계산기 (제대로 된 infix -> postfix, 중위표기법 -> 후위표기법)](https://maytrees.tistory.com/71)
 * [#include sstream](https://word.tistory.com/24)
+* [ios::sync_with_stdio(false); 에 관한 질문입니다!](https://www.acmicpc.net/board/view/8074)
+* [C++ calculator using classes](https://codereview.stackexchange.com/questions/146616/c-calculator-using-classes)
