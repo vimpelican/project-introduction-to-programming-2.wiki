@@ -20,3 +20,4 @@
 * [What are the most widely used C++ vector/matrix math/linear algebra libraries, and their cost and benefit tradeoffs?](https://stackoverflow.com/questions/1380371/what-are-the-most-widely-used-c-vector-matrix-math-linear-algebra-libraries-a)
 * [C++ 추상 클래스](http://tcpschool.com/cpp/cpp_polymorphism_abstract)
 * [C++ 정확한 PI값](https://m.blog.naver.com/PostView.nhn?blogId=egohim&logNo=70172856878&proxyReferer=https%3A%2F%2Fwww.google.com%2F)
+* [VS error C2440](https://docs.microsoft.com/ko-kr/cpp/error-messages/compiler-errors-1/compiler-error-c2440?view=vs-2019)
