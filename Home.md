@@ -29,3 +29,4 @@
 * [How do I declare a 2d array in C++ using new?](https://stackoverflow.com/questions/936687/how-do-i-declare-a-2d-array-in-c-using-new)
 * [[C++] 2차원 배열 동적 할당, 해제하기](https://felixblog.tistory.com/72)
 * [loop continue](http://soen.kr/lecture/ccpp/cpp1/4-5-3.htm)
+* [[ Error LNK2019 ] Link Error 발생시 확인해볼 것들](https://vaert.tistory.com/5)
