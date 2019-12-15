@@ -24,3 +24,8 @@
 * [VS error C2440](https://docs.microsoft.com/ko-kr/cpp/error-messages/compiler-errors-1/compiler-error-c2440?view=vs-2019)
 * [What is the major difference between a vector and a stack?](https://stackoverflow.com/questions/8785841/what-is-the-major-difference-between-a-vector-and-a-stack)
 * [stack vs vector](https://www.acmicpc.net/board/view/8783)
+* [클래스의 응용 : 멤버 변수의 동적 할당](https://snbosoft.tistory.com/entry/%EC%A0%9C4%EC%9E%A5-%ED%81%B4%EB%9E%98%EC%8A%A4%EC%9D%98-%EC%9D%91%EC%9A%A9-%EB%A9%A4%EB%B2%84-%EB%B3%80%EC%88%98%EC%9D%98-%EB%8F%99%EC%A0%81-%ED%95%A0%EB%8B%B9)
+* [ASCII code table](http://www.silverwolf.co.kr/cplusplus/75484)
+* [How do I declare a 2d array in C++ using new?](https://stackoverflow.com/questions/936687/how-do-i-declare-a-2d-array-in-c-using-new)
+* [[C++] 2차원 배열 동적 할당, 해제하기](https://felixblog.tistory.com/72)
+* [loop continue](http://soen.kr/lecture/ccpp/cpp1/4-5-3.htm)
