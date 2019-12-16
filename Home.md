@@ -33,3 +33,4 @@
 * [예외처리 에러 원인과 해결 방법 0xC0000005](https://playlyun.tistory.com/88)
 * [if문에서 객체생성](https://okky.kr/article/63869)
 * [C++ pair 클래스 정리 및 예제](https://blockdmask.tistory.com/64)
+* [C++ reference : stringstream](http://www.cplusplus.com/reference/sstream/stringstream/)
