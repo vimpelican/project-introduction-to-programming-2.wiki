@@ -35,3 +35,4 @@
 * [C++ pair 클래스 정리 및 예제](https://blockdmask.tistory.com/64)
 * [C++ reference : stringstream](http://www.cplusplus.com/reference/sstream/stringstream/)
 * [Declarations and Definitions (C++)](https://docs.microsoft.com/ko-kr/cpp/cpp/declarations-and-definitions-cpp?view=vs-2019)
+* [What is DWORD?](http://www.cplusplus.com/forum/general/185764/)
