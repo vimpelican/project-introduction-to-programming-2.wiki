@@ -36,3 +36,4 @@
 * [C++ reference : stringstream](http://www.cplusplus.com/reference/sstream/stringstream/)
 * [Declarations and Definitions (C++)](https://docs.microsoft.com/ko-kr/cpp/cpp/declarations-and-definitions-cpp?view=vs-2019)
 * [What is DWORD?](http://www.cplusplus.com/forum/general/185764/)
+* [Passing const char* as template argument](https://stackoverflow.com/questions/3773378/passing-const-char-as-template-argument)
