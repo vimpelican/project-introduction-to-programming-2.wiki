@@ -31,3 +31,4 @@
 * [loop continue](http://soen.kr/lecture/ccpp/cpp1/4-5-3.htm)
 * [[ Error LNK2019 ] Link Error 발생시 확인해볼 것들](https://vaert.tistory.com/5)
 * [예외처리 에러 원인과 해결 방법 0xC0000005](https://playlyun.tistory.com/88)
+* [if문에서 객체생성](https://okky.kr/article/63869)
