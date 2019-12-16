@@ -3,7 +3,7 @@
 ## 목차
 1. [구현해야 하는 기능들](https://github.com/chogyejin2/2019-2-Introduction-to-Programming_2-Project/wiki/%EA%B5%AC%ED%98%84%ED%95%B4%EC%95%BC-%ED%95%98%EB%8A%94-%EA%B8%B0%EB%8A%A5)
 2. [초기에 구상한 클래스 구조](https://github.com/snustcice/project-introduction-to-programming-2/wiki/%EC%B4%88%EA%B8%B0%EC%97%90-%EA%B5%AC%EC%83%81%ED%95%9C-%ED%81%B4%EB%9E%98%EC%8A%A4-%EA%B5%AC%EC%A1%B0)
-3. [현재 클래스 구조](https://github.com/snustcice/project-introduction-to-programming-2/wiki/%ED%98%84%EC%9E%AC-%ED%81%B4%EB%9E%98%EC%8A%A4-%EA%B5%AC%EC%A1%B0)
+3. [중간 단계의 클래스 구조](https://github.com/snustcice/project-introduction-to-programming-2/wiki/%ED%98%84%EC%9E%AC-%ED%81%B4%EB%9E%98%EC%8A%A4-%EA%B5%AC%EC%A1%B0)
 
 ## 참고자료
 * [isalpha()](http://www.cplusplus.com/reference/cctype/isalpha/)
